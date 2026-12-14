@@ -1,0 +1,13 @@
+{
+  "name": "kes-dao",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "pnpm --filter @kes/web dev",
+    "build": "pnpm --filter @kes/web build",
+    "lint": "pnpm --filter @kes/web lint"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}
